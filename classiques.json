@@ -1,0 +1,1567 @@
+[
+ {
+  "id": "mojito",
+  "nom": "Mojito",
+  "verre": "verre highball",
+  "ingredients": [
+   {
+    "nom": "rhum blanc",
+    "quantite": 4.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "4,5 cl de rhum blanc"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 2,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "2 cl de jus de citron vert frais"
+   },
+   {
+    "nom": "menthe",
+    "quantite": 6,
+    "unite": "feuille",
+    "note": null,
+    "texte": "6 feuilles de menthe"
+   },
+   {
+    "nom": "sucre",
+    "quantite": 2,
+    "unite": "cuillère de bar",
+    "note": "en poudre",
+    "texte": "2 cuillères de bar de sucre en poudre"
+   },
+   {
+    "nom": "eau gazeuse",
+    "quantite": null,
+    "unite": null,
+    "note": "pour compléter",
+    "texte": "Eau gazeuse pour compléter"
+   }
+  ],
+  "materiel": [
+   "pilon",
+   "cuillère de bar",
+   "doseur",
+   "verre highball"
+  ],
+  "etapes": [
+   "Dans le verre, écraser doucement la menthe avec le sucre et le jus de citron vert.",
+   "Ajouter le rhum et remplir de glace pilée.",
+   "Compléter d'eau gazeuse et mélanger délicatement."
+  ],
+  "garniture": "brin de menthe et quartier de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "margarita",
+  "nom": "Margarita",
+  "verre": "verre à margarita",
+  "ingredients": [
+   {
+    "nom": "tequila",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de tequila"
+   },
+   {
+    "nom": "triple sec",
+    "quantite": 2,
+    "unite": "cl",
+    "note": null,
+    "texte": "2 cl de triple sec"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "1,5 cl de jus de citron vert frais"
+   },
+   {
+    "nom": "sel",
+    "quantite": null,
+    "unite": null,
+    "note": "pour givrer le bord",
+    "texte": "Sel pour givrer le bord du verre"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "verre à margarita"
+  ],
+  "etapes": [
+   "Givrer le bord du verre avec du sel.",
+   "Secouer les ingrédients avec de la glace.",
+   "Filtrer dans le verre."
+  ],
+  "garniture": "quartier de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "daiquiri",
+  "nom": "Daiquiri",
+  "verre": "coupe",
+  "ingredients": [
+   {
+    "nom": "rhum blanc",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl de rhum blanc"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 2,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "2 cl de jus de citron vert frais"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de sirop de sucre"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "coupe"
+  ],
+  "etapes": [
+   "Secouer tous les ingrédients avec de la glace.",
+   "Filtrer dans une coupe bien froide."
+  ],
+  "garniture": null,
+  "source": "classique"
+ },
+ {
+  "id": "caipirinha",
+  "nom": "Caipirinha",
+  "verre": "verre old fashioned",
+  "ingredients": [
+   {
+    "nom": "cachaça",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl de cachaça"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 1,
+    "unite": "pièce",
+    "note": "coupé en quartiers",
+    "texte": "1 citron vert coupé en quartiers"
+   },
+   {
+    "nom": "sucre",
+    "quantite": 4,
+    "unite": "cuillère de bar",
+    "note": "en poudre",
+    "texte": "4 cuillères de bar de sucre en poudre"
+   }
+  ],
+  "materiel": [
+   "pilon",
+   "doseur",
+   "cuillère de bar",
+   "verre old fashioned"
+  ],
+  "etapes": [
+   "Écraser les quartiers de citron vert avec le sucre dans le verre.",
+   "Remplir de glace pilée.",
+   "Verser la cachaça et mélanger."
+  ],
+  "garniture": null,
+  "source": "classique"
+ },
+ {
+  "id": "negroni",
+  "nom": "Negroni",
+  "verre": "verre old fashioned",
+  "ingredients": [
+   {
+    "nom": "gin",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de gin"
+   },
+   {
+    "nom": "campari",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de campari"
+   },
+   {
+    "nom": "vermouth rouge",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de vermouth rouge"
+   }
+  ],
+  "materiel": [
+   "cuillère de bar",
+   "doseur",
+   "verre old fashioned"
+  ],
+  "etapes": [
+   "Verser les ingrédients sur de la glace dans le verre.",
+   "Mélanger doucement."
+  ],
+  "garniture": "demi-tranche d'orange",
+  "source": "classique"
+ },
+ {
+  "id": "old-fashioned",
+  "nom": "Old Fashioned",
+  "verre": "verre old fashioned",
+  "ingredients": [
+   {
+    "nom": "bourbon",
+    "quantite": 4.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "4,5 cl de bourbon"
+   },
+   {
+    "nom": "angostura",
+    "quantite": 2,
+    "unite": "trait",
+    "note": null,
+    "texte": "2 traits d'angostura"
+   },
+   {
+    "nom": "sucre",
+    "quantite": 1,
+    "unite": "pièce",
+    "note": "morceau",
+    "texte": "1 morceau de sucre"
+   },
+   {
+    "nom": "eau",
+    "quantite": null,
+    "unite": null,
+    "note": "quelques gouttes",
+    "texte": "Quelques gouttes d'eau"
+   }
+  ],
+  "materiel": [
+   "cuillère de bar",
+   "pilon",
+   "doseur",
+   "verre old fashioned"
+  ],
+  "etapes": [
+   "Imbiber le sucre d'angostura et de quelques gouttes d'eau, puis l'écraser.",
+   "Ajouter de gros glaçons et le bourbon.",
+   "Mélanger longuement."
+  ],
+  "garniture": "zeste d'orange",
+  "source": "classique"
+ },
+ {
+  "id": "manhattan",
+  "nom": "Manhattan",
+  "verre": "coupe",
+  "ingredients": [
+   {
+    "nom": "whisky rye",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de whisky rye"
+   },
+   {
+    "nom": "vermouth rouge",
+    "quantite": 2,
+    "unite": "cl",
+    "note": null,
+    "texte": "2 cl de vermouth rouge"
+   },
+   {
+    "nom": "angostura",
+    "quantite": 1,
+    "unite": "trait",
+    "note": null,
+    "texte": "1 trait d'angostura"
+   }
+  ],
+  "materiel": [
+   "verre à mélange",
+   "cuillère de bar",
+   "passoire",
+   "doseur",
+   "coupe"
+  ],
+  "etapes": [
+   "Mélanger les ingrédients sur glace dans le verre à mélange.",
+   "Filtrer dans une coupe froide."
+  ],
+  "garniture": "cerise au marasquin",
+  "source": "classique"
+ },
+ {
+  "id": "dry-martini",
+  "nom": "Dry Martini",
+  "verre": "verre à martini",
+  "ingredients": [
+   {
+    "nom": "gin",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl de gin"
+   },
+   {
+    "nom": "vermouth sec",
+    "quantite": 1,
+    "unite": "cl",
+    "note": null,
+    "texte": "1 cl de vermouth sec"
+   }
+  ],
+  "materiel": [
+   "verre à mélange",
+   "cuillère de bar",
+   "passoire",
+   "doseur",
+   "verre à martini"
+  ],
+  "etapes": [
+   "Mélanger sur glace dans le verre à mélange.",
+   "Filtrer dans un verre à martini froid."
+  ],
+  "garniture": "olive verte ou zeste de citron",
+  "source": "classique"
+ },
+ {
+  "id": "cosmopolitan",
+  "nom": "Cosmopolitan",
+  "verre": "verre à martini",
+  "ingredients": [
+   {
+    "nom": "vodka",
+    "quantite": 4,
+    "unite": "cl",
+    "note": "citron de préférence",
+    "texte": "4 cl de vodka (citron de préférence)"
+   },
+   {
+    "nom": "triple sec",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de triple sec"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "1,5 cl de jus de citron vert frais"
+   },
+   {
+    "nom": "jus de cranberry",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de jus de cranberry"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "verre à martini"
+  ],
+  "etapes": [
+   "Secouer tous les ingrédients avec de la glace.",
+   "Filtrer dans un verre à martini."
+  ],
+  "garniture": "zeste de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "moscow-mule",
+  "nom": "Moscow Mule",
+  "verre": "mug en cuivre",
+  "ingredients": [
+   {
+    "nom": "vodka",
+    "quantite": 4.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "4,5 cl de vodka"
+   },
+   {
+    "nom": "ginger beer",
+    "quantite": 12,
+    "unite": "cl",
+    "note": null,
+    "texte": "12 cl de ginger beer"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 1,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "1 cl de jus de citron vert frais"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "mug en cuivre"
+  ],
+  "etapes": [
+   "Remplir le mug de glace.",
+   "Verser la vodka et le jus de citron vert, compléter de ginger beer.",
+   "Mélanger doucement."
+  ],
+  "garniture": "rondelle de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "pina-colada",
+  "nom": "Piña Colada",
+  "verre": "verre hurricane",
+  "ingredients": [
+   {
+    "nom": "rhum blanc",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de rhum blanc"
+   },
+   {
+    "nom": "crème de coco",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de crème de coco"
+   },
+   {
+    "nom": "jus d'ananas",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de jus d'ananas"
+   }
+  ],
+  "materiel": [
+   "blender",
+   "doseur",
+   "verre hurricane"
+  ],
+  "etapes": [
+   "Mixer tous les ingrédients avec de la glace pilée.",
+   "Verser dans le verre."
+  ],
+  "garniture": "tranche d'ananas",
+  "source": "classique"
+ },
+ {
+  "id": "cuba-libre",
+  "nom": "Cuba Libre",
+  "verre": "verre highball",
+  "ingredients": [
+   {
+    "nom": "rhum blanc",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de rhum blanc"
+   },
+   {
+    "nom": "cola",
+    "quantite": 12,
+    "unite": "cl",
+    "note": null,
+    "texte": "12 cl de cola"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 1,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "1 cl de jus de citron vert frais"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "verre highball"
+  ],
+  "etapes": [
+   "Remplir le verre de glace.",
+   "Verser le rhum et le jus de citron vert, compléter de cola."
+  ],
+  "garniture": "quartier de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "gin-tonic",
+  "nom": "Gin Tonic",
+  "verre": "verre ballon",
+  "ingredients": [
+   {
+    "nom": "gin",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de gin"
+   },
+   {
+    "nom": "tonic",
+    "quantite": 15,
+    "unite": "cl",
+    "note": null,
+    "texte": "15 cl de tonic"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "verre ballon"
+  ],
+  "etapes": [
+   "Remplir le verre de glace.",
+   "Verser le gin puis le tonic.",
+   "Mélanger délicatement."
+  ],
+  "garniture": "rondelle de citron vert ou concombre",
+  "source": "classique"
+ },
+ {
+  "id": "whisky-sour",
+  "nom": "Whisky Sour",
+  "verre": "verre old fashioned",
+  "ingredients": [
+   {
+    "nom": "bourbon",
+    "quantite": 4.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "4,5 cl de bourbon"
+   },
+   {
+    "nom": "citron jaune",
+    "quantite": 2.5,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "2,5 cl de jus de citron frais"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 2,
+    "unite": "cl",
+    "note": null,
+    "texte": "2 cl de sirop de sucre"
+   },
+   {
+    "nom": "blanc d'œuf",
+    "quantite": 2,
+    "unite": "cl",
+    "note": "facultatif",
+    "texte": "2 cl de blanc d'œuf (facultatif)"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "verre old fashioned"
+  ],
+  "etapes": [
+   "Secouer sans glace si blanc d'œuf, puis secouer à nouveau avec de la glace.",
+   "Filtrer sur glace dans le verre."
+  ],
+  "garniture": "demi-tranche d'orange et cerise",
+  "source": "classique"
+ },
+ {
+  "id": "pisco-sour",
+  "nom": "Pisco Sour",
+  "verre": "coupe",
+  "ingredients": [
+   {
+    "nom": "pisco",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl de pisco"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 3,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "3 cl de jus de citron vert frais"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 2,
+    "unite": "cl",
+    "note": null,
+    "texte": "2 cl de sirop de sucre"
+   },
+   {
+    "nom": "blanc d'œuf",
+    "quantite": 1,
+    "unite": "pièce",
+    "note": null,
+    "texte": "1 blanc d'œuf"
+   },
+   {
+    "nom": "angostura",
+    "quantite": 3,
+    "unite": "trait",
+    "note": "sur la mousse",
+    "texte": "3 traits d'angostura sur la mousse"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "coupe"
+  ],
+  "etapes": [
+   "Secouer sans glace, puis à nouveau avec de la glace.",
+   "Filtrer dans une coupe.",
+   "Déposer les gouttes d'angostura sur la mousse."
+  ],
+  "garniture": null,
+  "source": "classique"
+ },
+ {
+  "id": "mai-tai",
+  "nom": "Mai Tai",
+  "verre": "verre old fashioned",
+  "ingredients": [
+   {
+    "nom": "rhum ambré",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de rhum ambré"
+   },
+   {
+    "nom": "rhum agricole",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de rhum agricole"
+   },
+   {
+    "nom": "triple sec",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": "curaçao de préférence",
+    "texte": "1,5 cl de curaçao orange"
+   },
+   {
+    "nom": "sirop d'orgeat",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de sirop d'orgeat"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 3,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "3 cl de jus de citron vert frais"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 0.75,
+    "unite": "cl",
+    "note": null,
+    "texte": "0,75 cl de sirop de sucre"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "verre old fashioned"
+  ],
+  "etapes": [
+   "Secouer tous les ingrédients avec de la glace.",
+   "Verser sur glace pilée."
+  ],
+  "garniture": "brin de menthe et quartier de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "bloody-mary",
+  "nom": "Bloody Mary",
+  "verre": "verre highball",
+  "ingredients": [
+   {
+    "nom": "vodka",
+    "quantite": 4.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "4,5 cl de vodka"
+   },
+   {
+    "nom": "jus de tomate",
+    "quantite": 9,
+    "unite": "cl",
+    "note": null,
+    "texte": "9 cl de jus de tomate"
+   },
+   {
+    "nom": "citron jaune",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "1,5 cl de jus de citron frais"
+   },
+   {
+    "nom": "sauce worcestershire",
+    "quantite": 2,
+    "unite": "trait",
+    "note": null,
+    "texte": "2 traits de sauce worcestershire"
+   },
+   {
+    "nom": "tabasco",
+    "quantite": null,
+    "unite": null,
+    "note": "selon le goût",
+    "texte": "Tabasco selon le goût"
+   },
+   {
+    "nom": "sel de céleri",
+    "quantite": null,
+    "unite": null,
+    "note": "une pincée",
+    "texte": "Une pincée de sel de céleri"
+   },
+   {
+    "nom": "poivre",
+    "quantite": null,
+    "unite": null,
+    "note": "une pincée",
+    "texte": "Une pincée de poivre"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "verre highball"
+  ],
+  "etapes": [
+   "Verser tous les ingrédients dans le verre rempli de glace.",
+   "Mélanger doucement."
+  ],
+  "garniture": "branche de céleri",
+  "source": "classique"
+ },
+ {
+  "id": "spritz",
+  "nom": "Spritz",
+  "verre": "verre à vin",
+  "ingredients": [
+   {
+    "nom": "prosecco",
+    "quantite": 9,
+    "unite": "cl",
+    "note": null,
+    "texte": "9 cl de prosecco"
+   },
+   {
+    "nom": "aperol",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl d'aperol"
+   },
+   {
+    "nom": "eau gazeuse",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl d'eau gazeuse"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "verre à vin"
+  ],
+  "etapes": [
+   "Remplir le verre de glace.",
+   "Verser le prosecco, l'Aperol puis l'eau gazeuse.",
+   "Mélanger doucement."
+  ],
+  "garniture": "demi-tranche d'orange",
+  "source": "classique"
+ },
+ {
+  "id": "tom-collins",
+  "nom": "Tom Collins",
+  "verre": "verre highball",
+  "ingredients": [
+   {
+    "nom": "gin",
+    "quantite": 4.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "4,5 cl de gin"
+   },
+   {
+    "nom": "citron jaune",
+    "quantite": 3,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "3 cl de jus de citron frais"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de sirop de sucre"
+   },
+   {
+    "nom": "eau gazeuse",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl d'eau gazeuse"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "verre highball"
+  ],
+  "etapes": [
+   "Secouer gin, citron et sirop avec de la glace.",
+   "Filtrer sur glace dans le verre et compléter d'eau gazeuse."
+  ],
+  "garniture": "tranche de citron et cerise",
+  "source": "classique"
+ },
+ {
+  "id": "french-75",
+  "nom": "French 75",
+  "verre": "flûte",
+  "ingredients": [
+   {
+    "nom": "gin",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de gin"
+   },
+   {
+    "nom": "citron jaune",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "1,5 cl de jus de citron frais"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de sirop de sucre"
+   },
+   {
+    "nom": "champagne",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl de champagne"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "flûte"
+  ],
+  "etapes": [
+   "Secouer gin, citron et sirop avec de la glace.",
+   "Filtrer dans la flûte et compléter de champagne."
+  ],
+  "garniture": "zeste de citron",
+  "source": "classique"
+ },
+ {
+  "id": "sidecar",
+  "nom": "Sidecar",
+  "verre": "coupe",
+  "ingredients": [
+   {
+    "nom": "cognac",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de cognac"
+   },
+   {
+    "nom": "triple sec",
+    "quantite": 2,
+    "unite": "cl",
+    "note": null,
+    "texte": "2 cl de triple sec"
+   },
+   {
+    "nom": "citron jaune",
+    "quantite": 2,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "2 cl de jus de citron frais"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "coupe"
+  ],
+  "etapes": [
+   "Secouer tous les ingrédients avec de la glace.",
+   "Filtrer dans une coupe."
+  ],
+  "garniture": "bord sucré (facultatif)",
+  "source": "classique"
+ },
+ {
+  "id": "white-lady",
+  "nom": "White Lady",
+  "verre": "coupe",
+  "ingredients": [
+   {
+    "nom": "gin",
+    "quantite": 4,
+    "unite": "cl",
+    "note": null,
+    "texte": "4 cl de gin"
+   },
+   {
+    "nom": "triple sec",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de triple sec"
+   },
+   {
+    "nom": "citron jaune",
+    "quantite": 2,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "2 cl de jus de citron frais"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "coupe"
+  ],
+  "etapes": [
+   "Secouer tous les ingrédients avec de la glace.",
+   "Filtrer dans une coupe."
+  ],
+  "garniture": null,
+  "source": "classique"
+ },
+ {
+  "id": "tequila-sunrise",
+  "nom": "Tequila Sunrise",
+  "verre": "verre highball",
+  "ingredients": [
+   {
+    "nom": "tequila",
+    "quantite": 4.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "4,5 cl de tequila"
+   },
+   {
+    "nom": "jus d'orange",
+    "quantite": 9,
+    "unite": "cl",
+    "note": null,
+    "texte": "9 cl de jus d'orange"
+   },
+   {
+    "nom": "grenadine",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de grenadine"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "verre highball"
+  ],
+  "etapes": [
+   "Verser la tequila et le jus d'orange sur glace.",
+   "Ajouter la grenadine doucement, sans mélanger, pour l'effet dégradé."
+  ],
+  "garniture": "demi-tranche d'orange",
+  "source": "classique"
+ },
+ {
+  "id": "long-island-iced-tea",
+  "nom": "Long Island Iced Tea",
+  "verre": "verre highball",
+  "ingredients": [
+   {
+    "nom": "vodka",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de vodka"
+   },
+   {
+    "nom": "tequila",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de tequila"
+   },
+   {
+    "nom": "rhum blanc",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de rhum blanc"
+   },
+   {
+    "nom": "gin",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de gin"
+   },
+   {
+    "nom": "triple sec",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de triple sec"
+   },
+   {
+    "nom": "citron jaune",
+    "quantite": 2.5,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "2,5 cl de jus de citron frais"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de sirop de sucre"
+   },
+   {
+    "nom": "cola",
+    "quantite": null,
+    "unite": null,
+    "note": "pour compléter",
+    "texte": "Cola pour compléter"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "verre highball"
+  ],
+  "etapes": [
+   "Verser tous les ingrédients sauf le cola sur glace.",
+   "Compléter de cola et mélanger doucement."
+  ],
+  "garniture": "rondelle de citron",
+  "source": "classique"
+ },
+ {
+  "id": "espresso-martini",
+  "nom": "Espresso Martini",
+  "verre": "verre à martini",
+  "ingredients": [
+   {
+    "nom": "vodka",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de vodka"
+   },
+   {
+    "nom": "liqueur de café",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de liqueur de café"
+   },
+   {
+    "nom": "café",
+    "quantite": 3,
+    "unite": "cl",
+    "note": "espresso chaud",
+    "texte": "1 espresso (3 cl)"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 1,
+    "unite": "cl",
+    "note": null,
+    "texte": "1 cl de sirop de sucre"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "verre à martini",
+   "machine à café"
+  ],
+  "etapes": [
+   "Secouer énergiquement avec de la glace.",
+   "Filtrer dans un verre à martini."
+  ],
+  "garniture": "3 grains de café",
+  "source": "classique"
+ },
+ {
+  "id": "mint-julep",
+  "nom": "Mint Julep",
+  "verre": "timbale",
+  "ingredients": [
+   {
+    "nom": "bourbon",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl de bourbon"
+   },
+   {
+    "nom": "menthe",
+    "quantite": 4,
+    "unite": "feuille",
+    "note": null,
+    "texte": "4 feuilles de menthe"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de sirop de sucre"
+   }
+  ],
+  "materiel": [
+   "pilon",
+   "cuillère de bar",
+   "doseur",
+   "timbale"
+  ],
+  "etapes": [
+   "Écraser doucement la menthe avec le sirop dans la timbale.",
+   "Remplir de glace pilée, verser le bourbon.",
+   "Mélanger jusqu'à ce que la timbale givre."
+  ],
+  "garniture": "brin de menthe",
+  "source": "classique"
+ },
+ {
+  "id": "americano",
+  "nom": "Americano",
+  "verre": "verre old fashioned",
+  "ingredients": [
+   {
+    "nom": "campari",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de campari"
+   },
+   {
+    "nom": "vermouth rouge",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de vermouth rouge"
+   },
+   {
+    "nom": "eau gazeuse",
+    "quantite": null,
+    "unite": null,
+    "note": "un trait",
+    "texte": "Un trait d'eau gazeuse"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "verre old fashioned"
+  ],
+  "etapes": [
+   "Verser Campari et vermouth sur glace.",
+   "Ajouter l'eau gazeuse et mélanger."
+  ],
+  "garniture": "demi-tranche d'orange",
+  "source": "classique"
+ },
+ {
+  "id": "boulevardier",
+  "nom": "Boulevardier",
+  "verre": "verre old fashioned",
+  "ingredients": [
+   {
+    "nom": "bourbon",
+    "quantite": 4.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "4,5 cl de bourbon"
+   },
+   {
+    "nom": "campari",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de campari"
+   },
+   {
+    "nom": "vermouth rouge",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl de vermouth rouge"
+   }
+  ],
+  "materiel": [
+   "verre à mélange",
+   "cuillère de bar",
+   "passoire",
+   "doseur",
+   "verre old fashioned"
+  ],
+  "etapes": [
+   "Mélanger sur glace dans le verre à mélange.",
+   "Filtrer sur un gros glaçon."
+  ],
+  "garniture": "zeste d'orange",
+  "source": "classique"
+ },
+ {
+  "id": "paloma",
+  "nom": "Paloma",
+  "verre": "verre highball",
+  "ingredients": [
+   {
+    "nom": "tequila",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de tequila"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 0.5,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "0,5 cl de jus de citron vert frais"
+   },
+   {
+    "nom": "soda pamplemousse",
+    "quantite": 10,
+    "unite": "cl",
+    "note": null,
+    "texte": "10 cl de soda pamplemousse"
+   },
+   {
+    "nom": "sel",
+    "quantite": null,
+    "unite": null,
+    "note": "une pincée",
+    "texte": "Une pincée de sel"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "verre highball"
+  ],
+  "etapes": [
+   "Verser tequila, citron vert et sel sur glace.",
+   "Compléter de soda pamplemousse et mélanger."
+  ],
+  "garniture": "quartier de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "kir",
+  "nom": "Kir",
+  "verre": "verre à vin",
+  "ingredients": [
+   {
+    "nom": "vin blanc",
+    "quantite": 9,
+    "unite": "cl",
+    "note": "bourgogne aligoté de préférence",
+    "texte": "9 cl de vin blanc sec (aligoté de préférence)"
+   },
+   {
+    "nom": "crème de cassis",
+    "quantite": 1,
+    "unite": "cl",
+    "note": null,
+    "texte": "1 cl de crème de cassis"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "verre à vin"
+  ],
+  "etapes": [
+   "Verser la crème de cassis puis le vin blanc bien frais."
+  ],
+  "garniture": null,
+  "source": "classique"
+ },
+ {
+  "id": "kir-royal",
+  "nom": "Kir Royal",
+  "verre": "flûte",
+  "ingredients": [
+   {
+    "nom": "champagne",
+    "quantite": 9,
+    "unite": "cl",
+    "note": null,
+    "texte": "9 cl de champagne"
+   },
+   {
+    "nom": "crème de cassis",
+    "quantite": 1,
+    "unite": "cl",
+    "note": null,
+    "texte": "1 cl de crème de cassis"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "flûte"
+  ],
+  "etapes": [
+   "Verser la crème de cassis puis le champagne bien frais."
+  ],
+  "garniture": null,
+  "source": "classique"
+ },
+ {
+  "id": "bellini",
+  "nom": "Bellini",
+  "verre": "flûte",
+  "ingredients": [
+   {
+    "nom": "prosecco",
+    "quantite": 10,
+    "unite": "cl",
+    "note": null,
+    "texte": "10 cl de prosecco"
+   },
+   {
+    "nom": "purée de pêche",
+    "quantite": 5,
+    "unite": "cl",
+    "note": "pêche blanche",
+    "texte": "5 cl de purée de pêche blanche"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "flûte"
+  ],
+  "etapes": [
+   "Verser la purée de pêche dans la flûte.",
+   "Compléter de prosecco et mélanger doucement."
+  ],
+  "garniture": null,
+  "source": "classique"
+ },
+ {
+  "id": "dark-n-stormy",
+  "nom": "Dark 'n' Stormy",
+  "verre": "verre highball",
+  "ingredients": [
+   {
+    "nom": "rhum ambré",
+    "quantite": 6,
+    "unite": "cl",
+    "note": "brun de préférence",
+    "texte": "6 cl de rhum brun"
+   },
+   {
+    "nom": "ginger beer",
+    "quantite": 10,
+    "unite": "cl",
+    "note": null,
+    "texte": "10 cl de ginger beer"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "verre highball"
+  ],
+  "etapes": [
+   "Remplir le verre de glace et verser la ginger beer.",
+   "Faire flotter le rhum par-dessus."
+  ],
+  "garniture": "quartier de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "ti-punch",
+  "nom": "Ti' Punch",
+  "verre": "verre old fashioned",
+  "ingredients": [
+   {
+    "nom": "rhum agricole",
+    "quantite": 5,
+    "unite": "cl",
+    "note": null,
+    "texte": "5 cl de rhum agricole"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 1,
+    "unite": "pièce",
+    "note": "un petit quartier",
+    "texte": "1 petit quartier de citron vert"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 1,
+    "unite": "cuillère de bar",
+    "note": "de canne",
+    "texte": "1 cuillère de bar de sirop de canne"
+   }
+  ],
+  "materiel": [
+   "cuillère de bar",
+   "doseur",
+   "verre old fashioned"
+  ],
+  "etapes": [
+   "Presser le quartier de citron vert dans le verre.",
+   "Ajouter le sirop de canne puis le rhum, mélanger.",
+   "Glace facultative."
+  ],
+  "garniture": null,
+  "source": "classique"
+ },
+ {
+  "id": "gimlet",
+  "nom": "Gimlet",
+  "verre": "coupe",
+  "ingredients": [
+   {
+    "nom": "gin",
+    "quantite": 6,
+    "unite": "cl",
+    "note": null,
+    "texte": "6 cl de gin"
+   },
+   {
+    "nom": "citron vert",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": "jus frais",
+    "texte": "1,5 cl de jus de citron vert frais"
+   },
+   {
+    "nom": "sirop de sucre",
+    "quantite": 1.5,
+    "unite": "cl",
+    "note": null,
+    "texte": "1,5 cl de sirop de sucre"
+   }
+  ],
+  "materiel": [
+   "shaker",
+   "passoire",
+   "doseur",
+   "coupe"
+  ],
+  "etapes": [
+   "Secouer tous les ingrédients avec de la glace.",
+   "Filtrer dans une coupe."
+  ],
+  "garniture": "rondelle de citron vert",
+  "source": "classique"
+ },
+ {
+  "id": "hugo",
+  "nom": "Hugo",
+  "verre": "verre à vin",
+  "ingredients": [
+   {
+    "nom": "prosecco",
+    "quantite": 10,
+    "unite": "cl",
+    "note": null,
+    "texte": "10 cl de prosecco"
+   },
+   {
+    "nom": "sirop de fleur de sureau",
+    "quantite": 2,
+    "unite": "cl",
+    "note": null,
+    "texte": "2 cl de sirop de fleur de sureau"
+   },
+   {
+    "nom": "menthe",
+    "quantite": 4,
+    "unite": "feuille",
+    "note": null,
+    "texte": "4 feuilles de menthe"
+   },
+   {
+    "nom": "eau gazeuse",
+    "quantite": 3,
+    "unite": "cl",
+    "note": null,
+    "texte": "3 cl d'eau gazeuse"
+   }
+  ],
+  "materiel": [
+   "doseur",
+   "cuillère de bar",
+   "verre à vin"
+  ],
+  "etapes": [
+   "Froisser la menthe dans le verre avec le sirop.",
+   "Ajouter la glace, le prosecco et l'eau gazeuse.",
+   "Mélanger doucement."
+  ],
+  "garniture": "rondelle de citron vert",
+  "source": "classique"
+ }
+]

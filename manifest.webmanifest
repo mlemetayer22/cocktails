@@ -1,0 +1,23 @@
+{
+  "name": "Carnet de cocktails",
+  "short_name": "Cocktails",
+  "description": "Mes recettes de cocktails, sur PC et téléphone.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f3ee",
+  "theme_color": "#1f5c4f",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "./?partage=1",
+    "method": "GET",
+    "params": { "title": "titre", "text": "texte", "url": "lien" }
+  }
+}

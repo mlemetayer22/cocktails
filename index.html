@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carnet de cocktails</title>
+<meta name="description" content="Mes recettes de cocktails, sur PC et téléphone.">
+<meta name="theme-color" content="#1f5c4f">
+<meta name="apple-mobile-web-app-title" content="Cocktails">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+
+  <!-- COLLECTION -->
+  <section id="vue-collection" class="view">
+    <div class="wrap">
+      <header class="top"><h1>Mes cocktails</h1><span id="count" class="muted small count"></span></header>
+      <button id="etat-synchro" class="sync-pill" type="button"></button>
+      <input id="search" type="search" placeholder="Nom ou ingrédients (ex. gin citron)" aria-label="Chercher">
+      <div class="chips" role="group" aria-label="Filtrer">
+        <button class="chip" data-f="tous" aria-pressed="true">Tous</button>
+        <button class="chip" data-f="classique" aria-pressed="false">Classiques</button>
+        <button class="chip" data-f="perso" aria-pressed="false">Mes recettes</button>
+      </div>
+      <div id="list" class="list"><p class="empty">Chargement de la collection…</p></div>
+    </div>
+  </section>
+
+  <!-- FICHE -->
+  <section id="vue-fiche" class="view" hidden>
+    <div class="wrap">
+      <button class="back" id="fiche-back">‹ Retour</button>
+      <div id="fiche"></div>
+    </div>
+  </section>
+
+  <!-- AJOUTER -->
+  <section id="vue-ajout" class="view" hidden>
+    <div class="wrap">
+      <header class="top"><h1 id="ajout-titre">Ajouter une recette</h1></header>
+      <div class="panel" id="etape-coller">
+        <div id="partage-note" class="status small" hidden></div>
+        <p class="muted small">Colle le texte d'une recette (site, message, livre…), ou la réponse JSON de Claude. Tu pourras tout corriger avant d'enregistrer.</p>
+        <textarea id="brut" rows="10" placeholder="Ex. : Mojito&#10;Ingrédients : 5 cl de rhum blanc, 3 cl de jus de citron vert…"></textarea>
+        <button class="btn" id="analyser">Analyser</button>
+        <div class="claude-box">
+          <h3>Avec Claude (plus précis)</h3>
+          <ol class="small">
+            <li>Colle ta recette ci-dessus, puis appuie sur <b>Préparer pour Claude</b> : la demande est copiée.</li>
+            <li>Colle-la dans Claude, puis copie sa réponse (le bloc de code).</li>
+            <li>Reviens ici, remplace le texte par la réponse et appuie sur <b>Analyser</b>.</li>
+          </ol>
+          <div class="row">
+            <button class="btn ghost grow" id="preparer-claude">Préparer pour Claude</button>
+            <a class="btn ghost" id="ouvrir-claude" href="https://claude.ai/new" target="_blank" rel="noopener">Ouvrir Claude</a>
+          </div>
+        </div>
+        <button class="btn ghost" id="exemple">Voir un exemple</button>
+      </div>
+
+      <div class="panel" id="etape-verif" hidden>
+        <div id="analyse-status" class="status small"></div>
+        <label class="f">Nom<input type="text" id="f-nom"></label>
+        <div class="row">
+          <label class="f grow">Verre<input type="text" id="f-verre" placeholder="coupe, highball…"></label>
+          <label class="f grow">Garniture<input type="text" id="f-garniture" placeholder="zeste d'orange…"></label>
+        </div>
+        <h3>Ingrédients</h3>
+        <div id="f-ing" class="edit-ing"></div>
+        <button class="btn ghost" id="add-ing">+ Ajouter un ingrédient</button>
+        <label class="f">Matériel (un par ligne)<textarea id="f-mat" rows="4"></textarea></label>
+        <label class="f">Étapes (une par ligne)<textarea id="f-etapes" rows="6"></textarea></label>
+        <div class="row">
+          <button class="btn grow" id="enregistrer">Enregistrer dans ma collection</button>
+          <button class="btn ghost" id="recommencer">Annuler</button>
+        </div>
+      </div>
+
+      <div class="panel" id="etape-lot" hidden>
+        <div id="lot-status" class="status small"></div>
+        <ul id="lot-liste" class="lot"></ul>
+        <div class="row">
+          <button class="btn grow" id="lot-ok">Tout importer</button>
+          <button class="btn ghost" id="lot-annuler">Annuler</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MON BAR -->
+  <section id="vue-bar" class="view" hidden>
+    <div class="wrap" id="mb-racine"></div>
+  </section>
+
+  <!-- RÉGLAGES -->
+  <section id="vue-reglages" class="view" hidden>
+    <div class="wrap">
+      <header class="top"><h1>Réglages</h1></header>
+
+      <div class="sheet">
+        <h2>Synchronisation</h2>
+        <p class="small muted">Tes recettes et ton bar sont gardés sur cet appareil. Pour les partager entre ton PC et ton téléphone, l'app les enregistre aussi dans ton dépôt GitHub privé.</p>
+        <div id="sync-etat" class="status small"></div>
+        <label class="f">Jeton d'accès GitHub
+          <input type="password" id="r-jeton" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="github_pat_…">
+        </label>
+        <label class="f">Dépôt des recettes
+          <input type="text" id="r-depot" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="cocktails-donnees">
+        </label>
+        <div class="row">
+          <button class="btn grow" id="r-connecter">Enregistrer et synchroniser</button>
+          <button class="btn ghost" id="r-deconnecter">Oublier le jeton</button>
+        </div>
+        <details class="small">
+          <summary>Comment obtenir un jeton ?</summary>
+          <ol>
+            <li>Sur github.com : ta photo › <b>Settings</b> › <b>Developer settings</b> › <b>Personal access tokens</b> › <b>Fine-grained tokens</b> › <b>Generate new token</b>.</li>
+            <li>Nom : « cocktails ». Durée : la plus longue proposée.</li>
+            <li><b>Repository access</b> : <i>Only select repositories</i>, choisis ton dépôt de recettes (privé).</li>
+            <li><b>Permissions</b> › <b>Contents</b> : <i>Read and write</i>. Rien d'autre.</li>
+            <li>Génère, copie le jeton et colle-le ici. Fais pareil (même jeton ou un autre) sur chaque appareil.</li>
+          </ol>
+        </details>
+      </div>
+
+      <div class="sheet">
+        <h2>Sauvegarde</h2>
+        <p class="small muted">Un fichier avec toutes tes recettes perso et ton bar. Utile en secours, ou pour échanger sans GitHub.</p>
+        <div class="row">
+          <button class="btn ghost grow" id="r-exporter">Exporter le fichier</button>
+          <label class="btn ghost grow file-btn">Importer un fichier<input type="file" id="r-importer" accept=".json,application/json" hidden></label>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <h2>Installer l'app</h2>
+        <p class="small muted">Sur Android, dans Chrome : menu ⋮ › <b>Ajouter à l'écran d'accueil</b> › <b>Installer</b>. Sur PC, dans Chrome ou Edge : l'icône d'installation dans la barre d'adresse.</p>
+        <button class="btn" id="r-installer" hidden>Installer maintenant</button>
+        <p class="small muted" id="r-version"></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<nav class="tabs" aria-label="Navigation">
+  <button data-tab="collection" aria-current="page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14l-6 8v6l3 2H8l3-2v-6z"/></svg>Collection</button>
+  <button data-tab="ajout">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg>Ajouter</button>
+  <button data-tab="bar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v4l-3 4v9h10v-9l-3-4V3"/><path d="M7 14h10"/></svg>Mon bar</button>
+  <button data-tab="reglages">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Réglages</button>
+</nav>
+<div id="toast" class="toast" hidden></div>
+
+<script src="app.js"></script>
+<script src="monbar.js"></script>
+<script>
+(function(){
+  var mb = window.initMonBar(document.getElementById("mb-racine"), function(){ return window.toutesRecettes(); });
+  var btn = document.querySelector('nav.tabs button[data-tab="bar"]');
+  if (btn) btn.addEventListener("click", function(){ mb.rafraichir(); });
+  window.addEventListener("cocktails:donnees", function(){ mb.rafraichir(); });
+})();
+</script>
+</body>
+</html>
